@@ -1,0 +1,6 @@
+# Pipeline
+requests==2.34.2
+
+# Streamlit dashboard
+streamlit==1.68.0
+pandas==3.1.2
